@@ -1,0 +1,28 @@
+/* Write your CSS here */
+.team-matches-container {
+  background-color: #1e293b;
+  color: white;
+  min-height: 100vh;
+  padding: 20px;
+  font-family: 'Bree Serif';
+}
+
+.team-banner {
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.latest-heading {
+  font-size: 24px;
+  margin: 16px 0;
+}
+
+.recent-matches-list {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+}
+.more-details {
+  margin-top: 10px;
+}
